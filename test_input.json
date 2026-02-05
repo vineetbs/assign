@@ -1,0 +1,22 @@
+{
+  "inputs": {
+    "operating_conditions": {
+      "power_watts": 150,
+      "ambient_temp_c": 25,
+      "air_velocity_ms": 1
+    },
+    "heat_sink_geometry": {
+      "width_m": 0.116,
+      "length_m": 0.09,
+      "base_thickness_m": 0.0025,
+      "fin_height_m": 0.0245,
+      "fin_thickness_m": 0.0008,
+      "num_fins": 60
+    },
+    "chip_geometry": {
+      "die_width_m": 0.045,
+      "die_length_m": 0.0525,
+      "tim_thickness_m": 0.0001
+    }
+  }
+}
